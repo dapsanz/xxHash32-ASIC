@@ -1,0 +1,647 @@
+
+                           Design Compiler Graphical 
+                                 DC Ultra (TM)
+                                  DFTMAX (TM)
+                              Power Compiler (TM)
+                                 DesignWare (R)
+                                 DC Expert (TM)
+                               Design Vision (TM)
+                               HDL Compiler (TM)
+                               VHDL Compiler (TM)
+                                  DFT Compiler
+                               Design Compiler(R)
+
+               Version Q-2019.12-SP5 for linux64 - Jul 15, 2020 
+
+                    Copyright (c) 1988 - 2020 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+            or distribution of this software is strictly prohibited.
+Initializing...
+Initializing gui preferences from file  /home/dperezs/.synopsys_dv_prefs.tcl
+set target_library "../../models/saed90nm_typ_ht.db"
+../../models/saed90nm_typ_ht.db
+set link_library "* $target_library"
+* ../../models/saed90nm_typ_ht.db
+analyze -format vhdl {../../HDL/reg.vhd ../../HDL/counter.vhd ../../HDL/mult32.vhd ../../HDL/data_buffer.vhd ../../HDL/controller.vhd ../../HDL/datapath.vhd ../../HDL/interface.vhd}
+Running PRESTO HDLC
+-- Compiling Source File ../../HDL/reg.vhd
+Compiling Entity Declaration REG
+Compiling Architecture BEHAVIORAL of REG
+Warning:  ../../HDL/reg.vhd:37: The architecture Behavioral has already been analyzed. It is being replaced. (VHD-4)
+-- Compiling Source File ../../HDL/counter.vhd
+Compiling Entity Declaration COUNTER
+Compiling Architecture BEHAVIORAL of COUNTER
+Warning:  ../../HDL/counter.vhd:59: The architecture Behavioral has already been analyzed. It is being replaced. (VHD-4)
+-- Compiling Source File ../../HDL/mult32.vhd
+Compiling Entity Declaration MULT32
+Compiling Architecture BEHAVIORAL of MULT32
+Warning:  ../../HDL/mult32.vhd:36: The architecture Behavioral has already been analyzed. It is being replaced. (VHD-4)
+-- Compiling Source File ../../HDL/data_buffer.vhd
+Compiling Entity Declaration DATA_BUFFER
+Compiling Architecture BEHAVIORAL of DATA_BUFFER
+Warning:  ../../HDL/data_buffer.vhd:36: The architecture Behavioral has already been analyzed. It is being replaced. (VHD-4)
+-- Compiling Source File ../../HDL/controller.vhd
+Compiling Entity Declaration CONTROLLER
+Compiling Architecture BEHAVIORAL of CONTROLLER
+Warning:  ../../HDL/controller.vhd:72: The architecture Behavioral has already been analyzed. It is being replaced. (VHD-4)
+-- Compiling Source File ../../HDL/datapath.vhd
+Compiling Entity Declaration DATAPATH
+Compiling Architecture DATAPATH of DATAPATH
+Warning:  ../../HDL/datapath.vhd:69: The architecture Datapath has already been analyzed. It is being replaced. (VHD-4)
+-- Compiling Source File ../../HDL/interface.vhd
+Compiling Entity Declaration INTERFACE
+Compiling Architecture STRUCTURAL of INTERFACE
+Warning:  ../../HDL/interface.vhd:41: The architecture Structural has already been analyzed. It is being replaced. (VHD-4)
+Presto compilation completed successfully.
+Loading db file '/home/dperezs/Project/models/saed90nm_typ_ht.db'
+1
+elaborate interface
+Loading db file '/opt/cec/synopsys/syn/Q-2019.12-SP5/libraries/syn/gtech.db'
+Loading db file '/opt/cec/synopsys/syn/Q-2019.12-SP5/libraries/syn/standard.sldb'
+  Loading link library 'saed90nm_typ_ht'
+  Loading link library 'gtech'
+Running PRESTO HDLC
+Presto compilation completed successfully. (interface)
+Elaborated 1 design.
+Current design is now 'interface'.
+Information: Building the design 'controller'. (HDL-193)
+
+Statistics for case statements in always block at line 91 in file
+	'../../HDL/controller.vhd'
+===============================================
+|           Line           |  full/ parallel  |
+===============================================
+|           119            |    auto/auto     |
+===============================================
+
+Inferred memory devices in process
+	in routine controller line 81 in file
+		'../../HDL/controller.vhd'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|   curr_state_reg    | Flip-flop |   5   |  Y  | N  | Y  | N  | N  | N  | N  |
+===============================================================================
+Presto compilation completed successfully. (controller)
+Information: Building the design 'datapath'. (HDL-193)
+Warning:  ../../HDL/datapath.vhd:191: DEFAULT branch of CASE statement cannot be reached. (ELAB-311)
+Warning:  ../../HDL/datapath.vhd:229: DEFAULT branch of CASE statement cannot be reached. (ELAB-311)
+Warning:  ../../HDL/datapath.vhd:235: DEFAULT branch of CASE statement cannot be reached. (ELAB-311)
+Warning:  ../../HDL/datapath.vhd:243: DEFAULT branch of CASE statement cannot be reached. (ELAB-311)
+Warning:  ../../HDL/datapath.vhd:249: DEFAULT branch of CASE statement cannot be reached. (ELAB-311)
+Warning:  ../../HDL/datapath.vhd:259: DEFAULT branch of CASE statement cannot be reached. (ELAB-311)
+Warning:  ../../HDL/datapath.vhd:265: DEFAULT branch of CASE statement cannot be reached. (ELAB-311)
+Warning:  ../../HDL/datapath.vhd:272: DEFAULT branch of CASE statement cannot be reached. (ELAB-311)
+Warning:  ../../HDL/datapath.vhd:278: DEFAULT branch of CASE statement cannot be reached. (ELAB-311)
+Warning:  ../../HDL/datapath.vhd:284: DEFAULT branch of CASE statement cannot be reached. (ELAB-311)
+Warning:  ../../HDL/datapath.vhd:293: DEFAULT branch of CASE statement cannot be reached. (ELAB-311)
+Warning:  ../../HDL/datapath.vhd:297: DEFAULT branch of CASE statement cannot be reached. (ELAB-311)
+Warning:  ../../HDL/datapath.vhd:301: DEFAULT branch of CASE statement cannot be reached. (ELAB-311)
+Warning:  ../../HDL/datapath.vhd:305: DEFAULT branch of CASE statement cannot be reached. (ELAB-311)
+Warning:  ../../HDL/datapath.vhd:309: DEFAULT branch of CASE statement cannot be reached. (ELAB-311)
+Warning:  ../../HDL/datapath.vhd:315: DEFAULT branch of CASE statement cannot be reached. (ELAB-311)
+Warning:  ../../HDL/datapath.vhd:321: DEFAULT branch of CASE statement cannot be reached. (ELAB-311)
+Warning:  ../../HDL/datapath.vhd:328: DEFAULT branch of CASE statement cannot be reached. (ELAB-311)
+
+Statistics for case statements in always block at line 191 in file
+	'../../HDL/datapath.vhd'
+===============================================
+|           Line           |  full/ parallel  |
+===============================================
+|           191            |    auto/auto     |
+===============================================
+
+Statistics for case statements in always block at line 196 in file
+	'../../HDL/datapath.vhd'
+===============================================
+|           Line           |  full/ parallel  |
+===============================================
+|           196            |    auto/auto     |
+===============================================
+
+Statistics for case statements in always block at line 207 in file
+	'../../HDL/datapath.vhd'
+===============================================
+|           Line           |  full/ parallel  |
+===============================================
+|           207            |    auto/auto     |
+===============================================
+
+Statistics for case statements in always block at line 229 in file
+	'../../HDL/datapath.vhd'
+===============================================
+|           Line           |  full/ parallel  |
+===============================================
+|           229            |    auto/auto     |
+===============================================
+
+Statistics for case statements in always block at line 235 in file
+	'../../HDL/datapath.vhd'
+===============================================
+|           Line           |  full/ parallel  |
+===============================================
+|           235            |    auto/auto     |
+===============================================
+
+Statistics for case statements in always block at line 243 in file
+	'../../HDL/datapath.vhd'
+===============================================
+|           Line           |  full/ parallel  |
+===============================================
+|           243            |    auto/auto     |
+===============================================
+
+Statistics for case statements in always block at line 249 in file
+	'../../HDL/datapath.vhd'
+===============================================
+|           Line           |  full/ parallel  |
+===============================================
+|           249            |    auto/auto     |
+===============================================
+
+Statistics for case statements in always block at line 256 in file
+	'../../HDL/datapath.vhd'
+===============================================
+|           Line           |  full/ parallel  |
+===============================================
+|           256            |    auto/auto     |
+===============================================
+
+Statistics for case statements in always block at line 259 in file
+	'../../HDL/datapath.vhd'
+===============================================
+|           Line           |  full/ parallel  |
+===============================================
+|           259            |    auto/auto     |
+===============================================
+
+Statistics for case statements in always block at line 265 in file
+	'../../HDL/datapath.vhd'
+===============================================
+|           Line           |  full/ parallel  |
+===============================================
+|           265            |    auto/auto     |
+===============================================
+
+Statistics for case statements in always block at line 272 in file
+	'../../HDL/datapath.vhd'
+===============================================
+|           Line           |  full/ parallel  |
+===============================================
+|           272            |    auto/auto     |
+===============================================
+
+Statistics for case statements in always block at line 278 in file
+	'../../HDL/datapath.vhd'
+===============================================
+|           Line           |  full/ parallel  |
+===============================================
+|           278            |    auto/auto     |
+===============================================
+
+Statistics for case statements in always block at line 284 in file
+	'../../HDL/datapath.vhd'
+===============================================
+|           Line           |  full/ parallel  |
+===============================================
+|           284            |    auto/auto     |
+===============================================
+
+Statistics for case statements in always block at line 293 in file
+	'../../HDL/datapath.vhd'
+===============================================
+|           Line           |  full/ parallel  |
+===============================================
+|           293            |    auto/auto     |
+===============================================
+
+Statistics for case statements in always block at line 297 in file
+	'../../HDL/datapath.vhd'
+===============================================
+|           Line           |  full/ parallel  |
+===============================================
+|           297            |    auto/auto     |
+===============================================
+
+Statistics for case statements in always block at line 301 in file
+	'../../HDL/datapath.vhd'
+===============================================
+|           Line           |  full/ parallel  |
+===============================================
+|           301            |    auto/auto     |
+===============================================
+
+Statistics for case statements in always block at line 305 in file
+	'../../HDL/datapath.vhd'
+===============================================
+|           Line           |  full/ parallel  |
+===============================================
+|           305            |    auto/auto     |
+===============================================
+
+Statistics for case statements in always block at line 309 in file
+	'../../HDL/datapath.vhd'
+===============================================
+|           Line           |  full/ parallel  |
+===============================================
+|           309            |    auto/auto     |
+===============================================
+
+Statistics for case statements in always block at line 315 in file
+	'../../HDL/datapath.vhd'
+===============================================
+|           Line           |  full/ parallel  |
+===============================================
+|           315            |    auto/auto     |
+===============================================
+
+Statistics for case statements in always block at line 321 in file
+	'../../HDL/datapath.vhd'
+===============================================
+|           Line           |  full/ parallel  |
+===============================================
+|           321            |    auto/auto     |
+===============================================
+
+Statistics for case statements in always block at line 328 in file
+	'../../HDL/datapath.vhd'
+===============================================
+|           Line           |  full/ parallel  |
+===============================================
+|           328            |    auto/auto     |
+===============================================
+Presto compilation completed successfully. (datapath)
+Information: Building the design 'reg' instantiated from design 'datapath' with
+	the parameters "w=32". (HDL-193)
+Warning:  ../../HDL/reg.vhd:39: The initial value for signal 'data' is not supported for synthesis. Presto ignores it.  (ELAB-130)
+
+Inferred memory devices in process
+	in routine reg_w32 line 43 in file
+		'../../HDL/reg.vhd'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|      data_reg       | Flip-flop |  32   |  Y  | N  | N  | N  | N  | N  | N  |
+===============================================================================
+Presto compilation completed successfully. (reg_w32)
+Information: Building the design 'reg' instantiated from design 'datapath' with
+	the parameters "w=2". (HDL-193)
+Warning:  ../../HDL/reg.vhd:39: The initial value for signal 'data' is not supported for synthesis. Presto ignores it.  (ELAB-130)
+
+Inferred memory devices in process
+	in routine reg_w2 line 43 in file
+		'../../HDL/reg.vhd'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|      data_reg       | Flip-flop |   2   |  Y  | N  | N  | N  | N  | N  | N  |
+===============================================================================
+Presto compilation completed successfully. (reg_w2)
+Information: Building the design 'counter' instantiated from design 'datapath' with
+	the parameters "w=2". (HDL-193)
+Warning:  ../../HDL/counter.vhd:61: The initial value for signal 'data' is not supported for synthesis. Presto ignores it.  (ELAB-130)
+
+Inferred memory devices in process
+	in routine counter_w2 line 65 in file
+		'../../HDL/counter.vhd'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|      data_reg       | Flip-flop |   2   |  Y  | N  | N  | N  | N  | N  | N  |
+===============================================================================
+Presto compilation completed successfully. (counter_w2)
+Information: Building the design 'mult32'. (HDL-193)
+Presto compilation completed successfully. (mult32)
+Information: Building the design 'data_buffer'. (HDL-193)
+Warning:  ../../HDL/data_buffer.vhd:39: The initial value for signal 'buf' is not supported for synthesis. Presto ignores it.  (ELAB-130)
+
+Inferred memory devices in process
+	in routine data_buffer line 43 in file
+		'../../HDL/data_buffer.vhd'.
+===============================================================================
+|    Register Name    |   Type    | Width | Bus | MB | AR | AS | SR | SS | ST |
+===============================================================================
+|       buf_reg       | Flip-flop |  128  |  Y  | N  | N  | N  | N  | N  | N  |
+===============================================================================
+Statistics for MUX_OPs
+======================================================
+| block name/line  | Inputs | Outputs | # sel inputs |
+======================================================
+|  data_buffer/53  |   4    |   32    |      2       |
+======================================================
+Presto compilation completed successfully. (data_buffer)
+1
+current_design interface
+Current design is 'interface'.
+{interface}
+link
+
+  Linking design 'interface'
+  Using the following designs and libraries:
+  --------------------------------------------------------------------------
+  * (8 designs)               /home/dperezs/Project/synthesis/saed90_caseB/interface.db, etc
+  saed90nm_typ_ht (library)   /home/dperezs/Project/models/saed90nm_typ_ht.db
+
+1
+check_design
+ 
+****************************************
+check_design summary:
+Version:     Q-2019.12-SP5
+Date:        Sat May  2 19:59:41 2026
+****************************************
+
+                   Name                                            Total
+--------------------------------------------------------------------------------
+Inputs/Outputs                                                      1
+    Unconnected ports (LINT-28)                                     1
+
+Cells                                                              10
+    Cells do not drive (LINT-1)                                     7
+    Connected to power or ground (LINT-32)                          2
+    Nets connected to multiple pins on same cell (LINT-33)          1
+--------------------------------------------------------------------------------
+
+Warning: In design 'datapath', cell 'B_47' does not drive any nets. (LINT-1)
+Warning: In design 'datapath', cell 'B_48' does not drive any nets. (LINT-1)
+Warning: In design 'datapath', cell 'B_49' does not drive any nets. (LINT-1)
+Warning: In design 'datapath', cell 'B_55' does not drive any nets. (LINT-1)
+Warning: In design 'datapath', cell 'B_56' does not drive any nets. (LINT-1)
+Warning: In design 'datapath', cell 'B_57' does not drive any nets. (LINT-1)
+Warning: In design 'counter_w2', cell 'C34' does not drive any nets. (LINT-1)
+Warning: In design 'controller', port 'din_valid_bytes[0]' is not connected to any nets. (LINT-28)
+Warning: In design 'datapath', a pin on submodule 'u_mult' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'a[5]' is connected to logic 1. 
+Warning: In design 'datapath', a pin on submodule 'u_mult' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'a[0]' is connected to logic 1. 
+Warning: In design 'datapath', the same net is connected to more than one pin on submodule 'u_mult'. (LINT-33)
+   Net '*Logic1*' is connected to pins 'a[5]', 'a[0]''.
+1
+create_clock -name clk -period 40.0 [get_ports clk]
+1
+set_max_area 52401.0
+1
+compile_ultra
+Loading db file '/opt/cec/synopsys/syn/Q-2019.12-SP5/libraries/syn/dw_foundation.sldb'
+Warning: DesignWare synthetic library dw_foundation.sldb is added to the synthetic_library in the current command. (UISN-40)
+Information: Performing power optimization. (PWR-850)
+Alib files are up-to-date.
+Information: Evaluating DesignWare library utilization. (UISN-27)
+
+============================================================================
+| DesignWare Building Block Library  |         Version         | Available |
+============================================================================
+| Basic DW Building Blocks           | Q-2019.12-DWBB_201912.5 |     *     |
+| Licensed DW Building Blocks        | Q-2019.12-DWBB_201912.5 |     *     |
+============================================================================
+
+Information: Sequential output inversion is enabled.  SVF file must be used for formal verification. (OPT-1208)
+
+Information: There are 11 potential problems in your design. Please run 'check_design' for more information. (LINT-99)
+
+Information: Uniquified 6 instances of design 'reg_w32'. (OPT-1056)
+Information: Uniquified 2 instances of design 'counter_w2'. (OPT-1056)
+  Simplifying Design 'interface'
+
+Loaded alib file './alib-52/saed90nm_typ_ht.db.alib'
+  Building model 'DW01_NAND2'
+Information: Ungrouping hierarchy u_controller before Pass 1 (OPT-776)
+Information: Ungrouping hierarchy u_datapath/u_acc1 before Pass 1 (OPT-776)
+Information: Ungrouping hierarchy u_datapath/u_rem_words before Pass 1 (OPT-776)
+Information: Ungrouping hierarchy u_datapath/u_buf_idx before Pass 1 (OPT-776)
+Information: Ungrouping hierarchy u_datapath/u_mult before Pass 1 (OPT-776)
+Information: Ungrouping hierarchy u_datapath/u_buffer before Pass 1 (OPT-776)
+Information: Ungrouping hierarchy u_datapath/u_byte_cnt before Pass 1 (OPT-776)
+Information: Ungrouping hierarchy u_datapath/u_acc before Pass 1 (OPT-776)
+Information: Ungrouping hierarchy u_datapath/u_acc4 before Pass 1 (OPT-776)
+Information: Ungrouping hierarchy u_datapath/u_acc3 before Pass 1 (OPT-776)
+Information: Ungrouping hierarchy u_datapath/u_acc2 before Pass 1 (OPT-776)
+Information: Ungrouping hierarchy u_datapath/u_ptr before Pass 1 (OPT-776)
+Information: Ungrouping 12 of 14 hierarchies before Pass 1 (OPT-775)
+Information: State dependent leakage is now switched from on to off.
+
+  Beginning Pass 1 Mapping
+  ------------------------
+  Processing 'datapath'
+Information: Added key list 'DesignWare' to design 'datapath'. (DDB-72)
+ Implement Synthetic for 'datapath'.
+Information: Added key list 'DesignWare' to design 'datapath_RSOP_105'. (DDB-72)
+  Processing 'interface'
+
+  Updating timing information
+Information: Updating design information... (UID-85)
+Information: Complementing port 'en_ptr' in design 'datapath'.
+	 The new name of the port is 'en_ptr_BAR'. (OPT-319)
+
+Threshold voltage group cell usage:
+>> saed90cell 100.00%
+
+  Beginning Mapping Optimizations  (Ultra High effort)
+  -------------------------------
+  Mapping Optimization (Phase 1)
+
+                                  TOTAL                                                
+   ELAPSED            WORST NEG   SETUP    DESIGN                              LEAKAGE 
+    TIME      AREA      SLACK     COST    RULE COST         ENDPOINT            POWER  
+  --------- --------- --------- --------- --------- ------------------------- ---------
+    0:00:19   45658.8     34.23    1597.6       0.0                           816986560.0000
+    0:00:19   45537.2     34.85    1661.9       0.0                           815601280.0000
+
+Threshold voltage group cell usage:
+>> saed90cell 100.00%
+
+  Beginning Constant Register Removal
+  -----------------------------------
+    0:00:19   45590.6     34.85    1661.9       0.0                           819108224.0000
+    0:00:20   45585.1     34.85    1661.9       0.0                           819068608.0000
+
+Threshold voltage group cell usage:
+>> saed90cell 100.00%
+
+  Beginning Global Optimizations
+  ------------------------------
+  Numerical Synthesis (Phase 1)
+  Numerical Synthesis (Phase 2)
+  Global Optimization (Phase 1)
+  Global Optimization (Phase 2)
+  Global Optimization (Phase 3)
+  Global Optimization (Phase 4)
+  Global Optimization (Phase 5)
+  Global Optimization (Phase 6)
+  Global Optimization (Phase 7)
+  Global Optimization (Phase 8)
+  Global Optimization (Phase 9)
+  Global Optimization (Phase 10)
+  Global Optimization (Phase 11)
+  Global Optimization (Phase 12)
+  Global Optimization (Phase 13)
+  Global Optimization (Phase 14)
+  Global Optimization (Phase 15)
+  Global Optimization (Phase 16)
+  Global Optimization (Phase 17)
+  Global Optimization (Phase 18)
+  Global Optimization (Phase 19)
+  Global Optimization (Phase 20)
+  Global Optimization (Phase 21)
+  Global Optimization (Phase 22)
+  Global Optimization (Phase 23)
+  Global Optimization (Phase 24)
+  Global Optimization (Phase 25)
+  Global Optimization (Phase 26)
+  Global Optimization (Phase 27)
+  Global Optimization (Phase 28)
+  Global Optimization (Phase 29)
+  Global Optimization (Phase 30)
+
+Threshold voltage group cell usage:
+>> saed90cell 100.00%
+
+  Beginning Isolate Ports
+  -----------------------
+
+Threshold voltage group cell usage:
+>> saed90cell 100.00%
+
+  Beginning Delay Optimization
+  ----------------------------
+    0:00:21   43087.6     37.74    1965.3       0.0                           692099776.0000
+    0:00:33   43882.0     22.57    1089.3       0.0                           721897088.0000
+    0:00:33   43882.0     22.57    1089.3       0.0                           721897088.0000
+    0:00:33   43903.2     22.57    1089.2       0.0                           722606144.0000
+
+Threshold voltage group cell usage:
+>> saed90cell 100.00%
+    0:00:34   43870.0     22.57    1089.2       0.0                           722164352.0000
+    0:00:34   43864.5     22.57    1089.2       0.0                           722093120.0000
+
+  Beginning WLM Backend Optimization
+  --------------------------------------
+    0:00:35   43319.8     22.50    1081.2       0.0                           697150656.0000
+    0:00:36   43319.8     22.50    1081.2       0.0                           697150656.0000
+    0:00:36   43319.8     22.50    1081.2       0.0                           697150656.0000
+    0:00:36   43204.6     22.50    1080.9       0.0                           690435264.0000
+    0:00:36   43204.6     22.50    1080.9       0.0                           690435264.0000
+    0:00:37   43204.6     22.50    1080.9       0.0                           690435264.0000
+    0:00:37   43204.6     22.50    1080.9       0.0                           690435264.0000
+    0:00:37   43204.6     22.50    1080.9       0.0                           690435264.0000
+    0:00:37   43204.6     22.50    1080.9       0.0                           690435264.0000
+    0:00:38   43204.6     22.50    1080.9       0.0                           690435264.0000
+    0:00:38   43204.6     22.50    1080.9       0.0                           690435264.0000
+    0:00:41   43241.5     22.46    1077.3       0.0                           691758272.0000
+    0:00:41   43241.5     22.46    1077.3       0.0                           691758272.0000
+    0:00:41   43241.5     22.46    1077.3       0.0                           691758272.0000
+    0:00:41   43241.5     22.46    1077.3       0.0                           691758272.0000
+    0:00:42   43241.5     22.46    1077.3       0.0                           691758272.0000
+    0:00:42   43241.5     22.46    1077.3       0.0                           691758272.0000
+    0:00:43   43241.5     22.46    1077.3       0.0                           691758272.0000
+    0:00:43   43241.5     22.46    1077.3       0.0                           691758272.0000
+    0:00:43   43241.5     22.46    1077.3       0.0                           691758272.0000
+    0:00:43   43241.5     22.46    1077.3       0.0                           691758272.0000
+    0:00:44   43241.5     22.46    1077.3       0.0                           691758272.0000
+    0:00:46   43838.7     14.20     572.7       0.0                           706047936.0000
+    0:00:46   43908.7     14.08     556.8       0.0                           707255040.0000
+
+Threshold voltage group cell usage:
+>> saed90cell 100.00%
+
+
+  Beginning Leakage Power Optimization  (max_leakage_power 0)
+  ------------------------------------
+
+                                  TOTAL                                                
+   ELAPSED            WORST NEG   SETUP    DESIGN                              LEAKAGE 
+    TIME      AREA      SLACK     COST    RULE COST         ENDPOINT            POWER  
+  --------- --------- --------- --------- --------- ------------------------- ---------
+    0:00:46   43908.7     14.08     556.8       0.0                           707255040.0000
+  Global Optimization (Phase 31)
+  Global Optimization (Phase 32)
+  Global Optimization (Phase 33)
+  Global Optimization (Phase 34)
+  Global Optimization (Phase 35)
+  Global Optimization (Phase 36)
+  Global Optimization (Phase 37)
+  Global Optimization (Phase 38)
+  Global Optimization (Phase 39)
+  Global Optimization (Phase 40)
+  Global Optimization (Phase 41)
+  Global Optimization (Phase 42)
+  Global Optimization (Phase 43)
+  Global Optimization (Phase 44)
+  Global Optimization (Phase 45)
+  Global Optimization (Phase 46)
+    0:00:49   44490.2      7.26     192.3       0.0                           704482432.0000
+    0:00:51   44573.2      7.16     190.4       0.0                           705829120.0000
+    0:00:51   44573.2      7.16     190.4       0.0                           705829120.0000
+    0:00:51   44505.9      7.16     190.4       0.0                           701296512.0000
+    0:00:51   44505.9      7.16     190.4       0.0                           701296512.0000
+    0:00:51   44505.9      7.16     190.4       0.0                           701296512.0000
+    0:00:51   44505.9      7.16     190.4       0.0                           701296512.0000
+    0:00:51   44505.9      7.16     190.4       0.0                           701296512.0000
+    0:00:51   44505.9      7.16     190.4       0.0                           701296512.0000
+    0:00:52   44505.9      7.16     190.4       0.0                           701296512.0000
+    0:00:52   44505.9      7.16     190.4       0.0                           701296512.0000
+    0:00:58   44870.9      5.63     144.2       0.0                           718298304.0000
+    0:00:58   44870.9      5.63     144.2       0.0                           718298304.0000
+    0:00:59   44922.5      5.43     128.9       0.0                           718905984.0000
+    0:00:59   44922.5      5.43     128.9       0.0                           718905984.0000
+    0:01:04   45029.4      5.06     123.7       0.0                           723335680.0000
+    0:01:04   45029.4      5.06     123.7       0.0                           723335680.0000
+    0:01:04   45029.4      5.06     123.7       0.0                           723335680.0000
+    0:01:04   45029.4      5.06     123.7       0.0                           723335680.0000
+    0:01:05   45029.4      5.06     123.7       0.0                           723335680.0000
+    0:01:05   45029.4      5.06     123.7       0.0                           723335680.0000
+    0:01:05   45029.4      5.06     123.7       0.0                           723335680.0000
+
+                                  TOTAL                                                
+   ELAPSED            WORST NEG   SETUP    DESIGN                              LEAKAGE 
+    TIME      AREA      SLACK     COST    RULE COST         ENDPOINT            POWER  
+  --------- --------- --------- --------- --------- ------------------------- ---------
+    0:01:05   45029.4      5.06     123.7       0.0                           723335680.0000
+    0:01:06   44254.3      5.39     129.8       0.0                           681473408.0000
+    0:01:07   44340.0      5.12     121.3       0.1                           689665280.0000
+    0:01:07   44340.0      5.12     121.3       0.1                           689665280.0000
+    0:01:07   44378.7      5.12     121.6       0.1                           691143168.0000
+    0:01:09   45022.9      2.78      48.3       0.0 u_datapath/u_acc1/data_reg[31]/D 702606272.0000
+    0:01:10   45569.4      1.23      10.9       0.1 u_datapath/u_acc1/data_reg[31]/D 714818560.0000
+    0:01:12   45822.9      0.53       2.7       0.1 u_datapath/u_acc3/data_reg[31]/D 719934720.0000
+    0:01:13   46122.4      0.12       0.2       0.1 u_datapath/u_acc/data_reg[31]/D 730583040.0000
+    0:01:14   46163.9      0.00       0.0       0.0                           732196864.0000
+    0:01:14   46163.9      0.00       0.0       0.0                           732196864.0000
+    0:01:14   46163.9      0.00       0.0       0.0                           732196864.0000
+    0:01:14   46163.9      0.00       0.0       0.0                           732196864.0000
+    0:01:14   46163.9      0.00       0.0       0.0                           732196864.0000
+    0:01:14   46163.9      0.00       0.0       0.0                           732196864.0000
+    0:01:15   45622.0      0.00       0.0       0.0                           700564864.0000
+Loading db file '/home/dperezs/Project/models/saed90nm_typ_ht.db'
+
+
+Note: Symbol # after min delay cost means estimated hold TNS across all active scenarios 
+
+
+  Optimization Complete
+  ---------------------
+Information: State dependent leakage is now switched from off to on.
+Information: Propagating switching activity (low effort zero delay simulation). (PWR-6)
+1
+report_area -hierarchy -nosplit > ../../reports/saed90_caseB_area.rep
+report_timing > ../../reports/saed90_caseB_timing.rep
+report_power > ../../reports/saed90_caseB_power.rep
+write -format ddc -hierarchy -output "../../outputs/dc_90nm_caseB.ddc"
+Writing ddc file '../../outputs/dc_90nm_caseB.ddc'.
+1
+write -format verilog -hierarchy -output "../../outputs/dc_90nm_caseB.v"
+Writing verilog file '/home/dperezs/Project/outputs/dc_90nm_caseB.v'.
+Warning: Verilog 'assign' or 'tran' statements are written out. (VO-4)
+1
+write_sdc "../../outputs/dc_90nm_caseB.sdc"
+1
+exit
+
+Memory usage for this session 152 Mbytes.
+Memory usage for this session including child processes 152 Mbytes.
+CPU usage for this session 73 seconds ( 0.02 hours ).
+Elapsed time for this session 77 seconds ( 0.02 hours ).
+
+Thank you...

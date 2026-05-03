@@ -1,0 +1,37 @@
+Warning: Neither event file or switching activity data present for power estimation. The command will propagate switching activity values for power calculation.  (PWR-246)
+Information: Running switching activity propagation with 4 threads!
+Information: Running averaged power analysis... (PWR-601)
+Information: Running power calculation with 4 threads. (PWR-602)
+****************************************
+Report : Averaged Power
+Design : interface
+Version: Q-2019.12-SP5
+Date   : Sat May  2 20:41:58 2026
+****************************************
+
+
+
+  Attributes
+  ----------
+      i  -  Including register clock pin internal power
+      u  -  User defined power group
+
+                        Internal  Switching  Leakage    Total
+Power Group             Power     Power      Power      Power   (     %)  Attrs
+--------------------------------------------------------------------------------
+clock_network           5.227e-06    0.0000    0.0000 5.227e-06 ( 0.78%)  i
+register                -4.498e-07
+                                  6.876e-07 1.396e-04 1.399e-04 (20.96%)  
+combinational           1.904e-05 7.320e-06 4.958e-04 5.222e-04 (78.26%)  
+sequential                 0.0000    0.0000    0.0000    0.0000 ( 0.00%)  
+memory                     0.0000    0.0000    0.0000    0.0000 ( 0.00%)  
+io_pad                     0.0000    0.0000    0.0000    0.0000 ( 0.00%)  
+black_box                  0.0000    0.0000    0.0000    0.0000 ( 0.00%)  
+
+  Net Switching Power  = 8.007e-06   ( 1.20%)
+  Cell Internal Power  = 2.382e-05   ( 3.57%)
+  Cell Leakage Power   = 6.355e-04   (95.23%)
+                         ---------
+Total Power            = 6.673e-04  (100.00%)
+
+1

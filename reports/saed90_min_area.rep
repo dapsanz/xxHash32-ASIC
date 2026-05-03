@@ -1,0 +1,45 @@
+ 
+****************************************
+Report : area
+Design : interface
+Version: Q-2019.12-SP5
+Date   : Sat May  2 19:35:57 2026
+****************************************
+
+Information: Updating design information... (UID-85)
+Library(s) Used:
+
+    saed90nm_typ_ht (File: /home/dperezs/Project/models/saed90nm_typ_ht.db)
+
+Number of ports:                          175
+Number of nets:                          3764
+Number of cells:                         3097
+Number of combinational cells:           2762
+Number of sequential cells:               331
+Number of macros/black boxes:               0
+Number of buf/inv:                        368
+Number of references:                      22
+
+Combinational area:              33647.615873
+Buf/Inv area:                     2034.892853
+Noncombinational area:            8273.203102
+Macro/Black Box area:                0.000000
+Net Interconnect area:            3571.402942
+
+Total cell area:                 41920.818975
+Total area:                      45492.221918
+
+Hierarchical area distribution
+------------------------------
+
+                                  Global cell area            Local cell area
+                                  -------------------  ----------------------------- 
+Hierarchical cell                 Absolute    Percent  Combi-      Noncombi-  Black-
+                                  Total       Total    national    national   boxes   Design
+--------------------------------  ----------  -------  ----------  ---------  ------  ---------
+interface                         41920.8190    100.0    775.9872   161.2800  0.0000  interface
+u_datapath                        40983.5518     97.8  32871.6287  8111.9231  0.0000  datapath
+--------------------------------  ----------  -------  ----------  ---------  ------  ---------
+Total                                                  33647.6159  8273.2031  0.0000
+
+1

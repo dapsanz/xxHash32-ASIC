@@ -1,0 +1,102 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 1
+Design : interface
+Version: Q-2019.12-SP5
+Date   : Sat May  2 19:59:37 2026
+****************************************
+
+Operating Conditions: TYPICAL   Library: saed90nm_typ_ht
+Wire Load Model Mode: enclosed
+
+  Startpoint: u_controller/curr_state_reg[2]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: u_datapath/u_acc/data_reg[15]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  interface          70000                 saed90nm_typ_ht
+  datapath           70000                 saed90nm_typ_ht
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  u_controller/curr_state_reg[2]/CLK (DFFARX1)            0.00       0.00 r
+  u_controller/curr_state_reg[2]/Q (DFFARX1)              0.36       0.36 f
+  U119/QN (NAND2X0)                                       0.69       1.05 r
+  U116/ZN (INVX0)                                         0.65       1.70 f
+  U142/QN (NAND2X0)                                       0.44       2.14 r
+  U143/ZN (INVX0)                                         0.51       2.65 f
+  U152/Q (AO222X1)                                        0.60       3.25 f
+  u_datapath/cyc (datapath)                               0.00       3.25 f
+  u_datapath/U4/ZN (INVX1)                                1.84       5.09 r
+  u_datapath/U202/Q (OR2X1)                               4.09       9.18 r
+  u_datapath/U203/ZN (INVX0)                              1.55      10.73 f
+  u_datapath/U5/QN (NOR2X0)                               2.71      13.44 r
+  u_datapath/U255/ZN (INVX0)                              2.22      15.67 f
+  u_datapath/U256/QN (NOR2X0)                             2.68      18.35 r
+  u_datapath/U257/Q (XOR2X1)                              1.10      19.45 f
+  u_datapath/U290/Q (XNOR2X1)                             0.68      20.13 f
+  u_datapath/U1472/CO (FADDX1)                            2.13      22.26 f
+  u_datapath/U1473/ZN (INVX0)                             0.43      22.69 r
+  u_datapath/U2326/CO (FADDX1)                            2.26      24.95 r
+  u_datapath/intadd_0/U21/CO (FADDX1)                     1.60      26.54 r
+  u_datapath/intadd_0/U20/CO (FADDX1)                     1.60      28.14 r
+  u_datapath/intadd_0/U19/CO (FADDX1)                     1.60      29.74 r
+  u_datapath/U2325/CO (FADDX1)                            1.60      31.33 r
+  u_datapath/U2324/CO (FADDX1)                            1.60      32.93 r
+  u_datapath/intadd_0/U16/CO (FADDX1)                     1.60      34.53 r
+  u_datapath/U2323/CO (FADDX1)                            1.60      36.12 r
+  u_datapath/U2322/CO (FADDX1)                            1.60      37.72 r
+  u_datapath/intadd_0/U13/CO (FADDX1)                     1.60      39.32 r
+  u_datapath/U2321/CO (FADDX1)                            1.60      40.91 r
+  u_datapath/U2320/CO (FADDX1)                            1.60      42.51 r
+  u_datapath/U2319/CO (FADDX1)                            1.60      44.10 r
+  u_datapath/U2318/CO (FADDX1)                            1.60      45.70 r
+  u_datapath/U2317/CO (FADDX1)                            1.60      47.30 r
+  u_datapath/U2316/CO (FADDX1)                            1.60      48.89 r
+  u_datapath/U2315/CO (FADDX1)                            1.60      50.49 r
+  u_datapath/U2314/CO (FADDX1)                            1.60      52.08 r
+  u_datapath/U2313/CO (FADDX1)                            1.60      53.68 r
+  u_datapath/U2312/CO (FADDX1)                            1.60      55.28 r
+  u_datapath/U2328/CO (FADDX1)                            1.57      56.85 r
+  u_datapath/U1154/ZN (INVX0)                             0.42      57.27 f
+  u_datapath/intadd_1/U7/CO (FADDX1)                      2.15      59.43 f
+  u_datapath/U2311/CO (FADDX1)                            1.55      60.98 f
+  u_datapath/U2310/CO (FADDX1)                            1.55      62.53 f
+  u_datapath/U2309/CO (FADDX1)                            1.55      64.09 f
+  u_datapath/U2308/CO (FADDX1)                            1.55      65.64 f
+  u_datapath/U2327/CO (FADDX1)                            1.54      67.18 f
+  u_datapath/U1078/Q (XOR2X1)                             0.77      67.96 r
+  u_datapath/U1079/Q (XOR3X1)                             0.76      68.71 f
+  u_datapath/U1080/Q (XNOR3X1)                            0.61      69.33 r
+  u_datapath/U1081/Q (XOR3X1)                             0.76      70.09 f
+  u_datapath/U1126/Q (XOR3X1)                             0.87      70.96 f
+  u_datapath/U1131/ZN (INVX0)                             0.54      71.49 r
+  u_datapath/U1149/Q (MUX21X1)                            0.66      72.16 r
+  u_datapath/U1150/Q (MUX21X1)                            0.80      72.96 f
+  u_datapath/U1151/Q (OA22X1)                             0.43      73.39 f
+  u_datapath/U1153/QN (NAND2X0)                           0.36      73.75 r
+  u_datapath/u_acc/data_reg[15]/D (DFFX1)                 0.30      74.05 r
+  data arrival time                                                 74.05
+
+  clock clk (rise edge)                                  80.00      80.00
+  clock network delay (ideal)                             0.00      80.00
+  u_datapath/u_acc/data_reg[15]/CLK (DFFX1)               0.00      80.00 r
+  library setup time                                     -0.13      79.87
+  data required time                                                79.87
+  --------------------------------------------------------------------------
+  data required time                                                79.87
+  data arrival time                                                -74.05
+  --------------------------------------------------------------------------
+  slack (MET)                                                        5.82
+
+
+1

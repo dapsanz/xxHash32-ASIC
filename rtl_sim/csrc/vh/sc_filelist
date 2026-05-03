@@ -1,0 +1,61 @@
+# This file contains the list of objects to create scsim.
+
+# --- $(VHDL_OBJS) dependency 
+VHDL_OBJS= $(EVENT_OBJS) $(CY_OBJS)
+
+LN      =ln -sf
+
+
+# --- create an archive for limited number objects..
+SCVHDL_0 = \
+	vh/IEEE___STD_LOGIC_1164__.o\
+	vh/IEEE___STD_LOGIC_1164____1.o\
+	vh/IEEE___NUMERIC_STD__.o\
+	vh/IEEE___NUMERIC_STD____1.o\
+	vh/IEEE___STD_LOGIC_TEXTIO__.o\
+	vh/IEEE___STD_LOGIC_TEXTIO____1.o\
+	vh/DEFAULT__TB_INTERFACE__BEHAVIORAL.o\
+	vh/DEFAULT__TB_INTERFACE__BEHAVIORAL__1.o\
+	vh/DEFAULT__INTERFACE__STRUCTURAL.o\
+	vh/DEFAULT__INTERFACE__STRUCTURAL__1.o\
+	vh/DEFAULT__CONTROLLER__BEHAVIORAL.o\
+	vh/DEFAULT__CONTROLLER__BEHAVIORAL__1.o\
+	vh/DEFAULT__DATAPATH__DATAPATH.o\
+	vh/DEFAULT__DATAPATH__DATAPATH__1.o\
+	vh/DEFAULT__REG__BEHAVIORAL.o\
+	vh/DEFAULT__REG__BEHAVIORAL__1.o\
+	vh/DEFAULT__COUNTER__BEHAVIORAL.o\
+	vh/DEFAULT__COUNTER__BEHAVIORAL__1.o\
+	vh/DEFAULT__MULT32__BEHAVIORAL.o\
+	vh/DEFAULT__MULT32__BEHAVIORAL__1.o\
+	vh/DEFAULT__DATA_BUFFER__BEHAVIORAL.o\
+	vh/DEFAULT__DATA_BUFFER__BEHAVIORAL__1.o
+linux64_scvhdl_0.so: $(SCVHDL_0) vh/sc_filelist
+	@ld -shared -z muldefs -o $(VSRC)/simv.daidir/scsim.db.dir/linux64_scvhdl_0.so $(SCVHDL_0)
+	@$(LN) $(VSRC)/simv.daidir/scsim.db.dir/linux64_scvhdl_0.so linux64_scvhdl_0.so
+
+
+clean_scvhdl:
+	-@if [ -f $(VSRC)/simv.daidir/scsim.db.dir/linux64_scvhdl_0.so ]; then rm -f $(VSRC)/simv.daidir/scsim.db.dir/linux64_scvhdl_0.so; fi
+	-@if [ -h linux64_scvhdl_0.so ]; then rm -f linux64_scvhdl_0.so; fi
+
+EVENT_OBJS=\
+	linux64_scvhdl_0.so\
+	vh/ScMain.o\
+	vh/scscomm.o\
+	vh/scsFilelist.o
+
+vh/ScMain.o: vh/ScMain.c
+	@$(CC) $(CFLAGS) -o $@ -I$(SYNOPSYS_SIM)/include -c vh/ScMain.c
+
+vh/scscomm.o: vh/scscomm.c
+	@$(CC) $(CFLAGS) -o $@ -I$(SYNOPSYS_SIM)/include -I$(SYNOPSYS_SIM)/linux64/lib -c vh/scscomm.c
+
+vh/scsFilelist.o: vh/scsFilelist.c
+	@$(CC) $(CFLAGS) -o $@ -I$(SYNOPSYS_SIM)/include -c vh/scsFilelist.c
+
+vh/mx_zoix.o: vh/mx_zoix.c
+	@$(CC) $(CFLAGS) -o $@ -I$(SYNOPSYS_SIM)/include -c vh/mx_zoix.c
+
+vh/mx_zoix.so: vh/mx_zoix.o $(EVENT_OBJS)
+	@$(CC) -shared -o $@ $^ -Wl,-rpath,$(VSRC)/simv.daidir/scsim.db.dir

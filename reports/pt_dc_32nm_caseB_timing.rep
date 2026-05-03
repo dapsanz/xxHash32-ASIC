@@ -1,0 +1,76 @@
+Information: Using automatic max wire load selection group 'predcaps'. (ENV-003)
+Information: Using automatic min wire load selection group 'predcaps'. (ENV-003)
+Information: Building multi voltage information for entire design. (MV-022)
+Warning: Some timing arcs have been disabled for breaking timing loops or because of constant propagation. Use the 'report_disable_timing' command to get the list of these disabled timing arcs. (PTE-003)
+****************************************
+Report : timing
+	-path_type full
+	-delay_type max
+	-max_paths 1
+	-sort_by slack
+Design : interface
+Version: Q-2019.12-SP5
+Date   : Sat May  2 20:41:56 2026
+****************************************
+
+
+  Startpoint: u_controller/curr_state_reg[0]
+               (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: u_datapath/u_acc3/data_reg[31]
+               (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  u_controller/curr_state_reg[0]/CLK (DFFARX2_RVT)        0.00       0.00 r
+  u_controller/curr_state_reg[0]/QN (DFFARX2_RVT)         0.00       0.00 f
+  U169/Y (AND2X1_RVT)                                     0.08       0.08 f
+  U131/Y (OR2X1_RVT)                                      0.06       0.15 f
+  U114/Y (NAND2X1_RVT)                                    0.06       0.20 r
+  u_datapath/U469/Y (OR2X4_RVT)                           0.01       0.22 r
+  u_datapath/U902/Y (NBUFFX4_RVT)                         0.02       0.24 r
+  u_datapath/U340/Y (NOR3X0_RVT)                          0.03       0.27 f
+  u_datapath/U1369/Y (NBUFFX16_RVT)                       0.04       0.30 f
+  u_datapath/U1419/Y (AO22X1_RVT)                         0.24       0.54 f
+  u_datapath/U1261/Y (OR2X1_RVT)                          0.06       0.60 f
+  u_datapath/U1239/Y (AO21X1_RVT)                         0.05       0.65 f
+  u_datapath/U285/Y (NBUFFX2_RVT)                         0.05       0.70 f
+  u_datapath/U1355/Y (AO22X1_RVT)                         0.07       0.77 f
+  u_datapath/U2004/Y (NOR4X1_RVT)                         0.05       0.82 r
+  u_datapath/U227/Y (NAND2X2_RVT)                         0.01       0.83 f
+  u_datapath/U495/Y (NBUFFX16_RVT)                        0.04       0.88 f
+  u_datapath/U2175/CO (FADDX1_RVT)                        0.43       1.30 f
+  u_datapath/U1742/CO (FADDX1_RVT)                        0.15       1.45 f
+  u_datapath/U67/CO (FADDX1_RVT)                          0.15       1.61 f
+  u_datapath/U53/CO (FADDX1_RVT)                          0.12       1.72 f
+  u_datapath/U1013/CO (FADDX1_RVT)                        0.12       1.84 f
+  u_datapath/U2495/CO (FADDX1_RVT)                        0.15       1.99 f
+  u_datapath/U552/SO (HADDX2_RVT)                         0.08       2.07 f
+  u_datapath/U37/S (FADDX1_RVT)                           0.12       2.19 f
+  u_datapath/U549/S (FADDX2_RVT)                          0.12       2.30 f
+  u_datapath/U414/S (FADDX2_RVT)                          0.12       2.42 f
+  u_datapath/U952/S (FADDX1_RVT)                          0.12       2.54 f
+  u_datapath/U554/Y (XOR3X2_RVT)                          0.11       2.64 f
+  u_datapath/U1451/Y (XOR3X2_RVT)                         0.08       2.72 r
+  u_datapath/U1450/Y (OAI22X2_RVT)                        0.01       2.73 f
+  u_datapath/U546/Y (AO22X2_RVT)                          0.07       2.80 f
+  u_datapath/u_acc3/data_reg[31]/D (DFFX2_RVT)            0.05       2.85 f
+  data arrival time                                                  2.85
+
+  clock clk (rise edge)                                   4.45       4.45
+  clock network delay (ideal)                             0.00       4.45
+  clock reconvergence pessimism                           0.00       4.45
+  u_datapath/u_acc3/data_reg[31]/CLK (DFFX2_RVT)                     4.45 r
+  library setup time                                     -0.03       4.42
+  data required time                                                 4.42
+  ------------------------------------------------------------------------------
+  data required time                                                 4.42
+  data arrival time                                                 -2.85
+  ------------------------------------------------------------------------------
+  slack (MET)                                                        1.57
+
+
+1

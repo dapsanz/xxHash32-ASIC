@@ -1,0 +1,96 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 1
+Design : interface
+Version: Q-2019.12-SP5
+Date   : Sat May  2 20:11:36 2026
+****************************************
+
+Operating Conditions: tt1p05v25c   Library: saed32rvt_tt1p05v25c
+Wire Load Model Mode: enclosed
+
+  Startpoint: u_controller/curr_state_reg[3]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: u_datapath/u_acc3/data_reg[31]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  interface          16000                 saed32rvt_tt1p05v25c
+  datapath           16000                 saed32rvt_tt1p05v25c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  u_controller/curr_state_reg[3]/CLK (DFFARX1_RVT)        0.00       0.00 r
+  u_controller/curr_state_reg[3]/QN (DFFARX1_RVT)         0.10       0.10 f
+  U119/Y (AND2X2_RVT)                                     0.17       0.27 f
+  U118/Y (AND2X2_RVT)                                     0.18       0.44 f
+  U147/Y (NAND3X0_RVT)                                    0.10       0.55 r
+  U116/Y (NAND3X2_RVT)                                    0.12       0.67 f
+  u_datapath/op[0] (datapath)                             0.00       0.67 f
+  u_datapath/U188/Y (INVX1_RVT)                           0.18       0.85 r
+  u_datapath/U43/Y (NAND2X2_RVT)                          0.07       0.92 f
+  u_datapath/U186/Y (INVX1_RVT)                           0.11       1.03 r
+  u_datapath/U411/Y (NAND2X0_RVT)                         0.05       1.08 f
+  u_datapath/U413/Y (OA22X1_RVT)                          0.09       1.17 f
+  u_datapath/U414/Y (AND2X1_RVT)                          0.08       1.25 f
+  u_datapath/U42/Y (AND2X2_RVT)                           0.11       1.36 f
+  u_datapath/U68/Y (AND2X4_RVT)                           0.14       1.51 f
+  u_datapath/U27/Y (AND2X1_RVT)                           0.36       1.86 f
+  u_datapath/U798/Y (AO22X1_RVT)                          0.28       2.14 f
+  u_datapath/U801/Y (NOR4X1_RVT)                          0.11       2.25 r
+  u_datapath/U21/Y (NAND2X2_RVT)                          0.14       2.39 f
+  u_datapath/U939/Y (AND2X1_RVT)                          0.29       2.69 f
+  u_datapath/U1454/S (FADDX1_RVT)                         0.30       2.98 f
+  u_datapath/U1477/S (FADDX1_RVT)                         0.25       3.24 f
+  u_datapath/U1489/S (FADDX1_RVT)                         0.24       3.47 f
+  u_datapath/U1491/S (FADDX1_RVT)                         0.20       3.67 f
+  u_datapath/U1535/Y (OR2X1_RVT)                          0.12       3.79 f
+  u_datapath/U46/Y (AO22X1_RVT)                           0.10       3.89 f
+  u_datapath/U45/Y (AO22X1_RVT)                           0.11       4.00 f
+  u_datapath/U98/Y (AO22X2_RVT)                           0.11       4.11 f
+  u_datapath/U51/Y (AO22X2_RVT)                           0.10       4.21 f
+  u_datapath/U129/CO (FADDX2_RVT)                         0.18       4.39 f
+  u_datapath/U131/Y (AO22X2_RVT)                          0.10       4.49 f
+  u_datapath/U90/Y (AO22X2_RVT)                           0.10       4.59 f
+  u_datapath/U117/CO (FADDX2_RVT)                         0.18       4.77 f
+  u_datapath/U207/Y (AO22X1_RVT)                          0.11       4.88 f
+  u_datapath/U124/Y (AO22X2_RVT)                          0.10       4.99 f
+  u_datapath/U93/Y (AO22X2_RVT)                           0.10       5.09 f
+  u_datapath/U91/Y (AO22X2_RVT)                           0.10       5.19 f
+  u_datapath/U81/Y (AO22X2_RVT)                           0.10       5.29 f
+  u_datapath/U79/Y (AO22X2_RVT)                           0.10       5.39 f
+  u_datapath/U366/Y (AO22X1_RVT)                          0.11       5.50 f
+  u_datapath/U97/CO (FADDX2_RVT)                          0.18       5.68 f
+  u_datapath/U95/Y (AO22X2_RVT)                           0.10       5.78 f
+  u_datapath/U195/Y (AO22X1_RVT)                          0.11       5.88 f
+  u_datapath/U377/CO (FADDX1_RVT)                         0.19       6.07 f
+  u_datapath/U181/Y (XOR3X1_RVT)                          0.19       6.26 f
+  u_datapath/U135/Y (XOR3X2_RVT)                          0.13       6.38 f
+  u_datapath/U134/Y (XOR3X2_RVT)                          0.15       6.53 f
+  u_datapath/U100/Y (XOR3X2_RVT)                          0.18       6.71 f
+  u_datapath/U53/Y (AO22X2_RVT)                           0.10       6.81 f
+  u_datapath/U2193/Y (AO22X1_RVT)                         0.11       6.92 f
+  u_datapath/u_acc3/data_reg[31]/D (DFFX1_RVT)            0.05       6.97 f
+  data arrival time                                                  6.97
+
+  clock clk (rise edge)                                   7.00       7.00
+  clock network delay (ideal)                             0.00       7.00
+  u_datapath/u_acc3/data_reg[31]/CLK (DFFX1_RVT)          0.00       7.00 r
+  library setup time                                     -0.03       6.97
+  data required time                                                 6.97
+  --------------------------------------------------------------------------
+  data required time                                                 6.97
+  data arrival time                                                 -6.97
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+1

@@ -1,0 +1,54 @@
+ 
+****************************************
+Report : power
+        -analysis_effort low
+Design : interface
+Version: Q-2019.12-SP5
+Date   : Sat May  2 19:35:58 2026
+****************************************
+
+
+Library(s) Used:
+
+    saed90nm_typ_ht (File: /home/dperezs/Project/models/saed90nm_typ_ht.db)
+
+
+Operating Conditions: TYPICAL   Library: saed90nm_typ_ht
+Wire Load Model Mode: enclosed
+
+Design        Wire Load Model            Library
+------------------------------------------------
+interface              70000             saed90nm_typ_ht
+datapath               70000             saed90nm_typ_ht
+
+
+Global Operating Voltage = 1.2  
+Power-specific unit information :
+    Voltage Units = 1V
+    Capacitance Units = 1.000000ff
+    Time Units = 1ns
+    Dynamic Power Units = 1uW    (derived from V,C,T units)
+    Leakage Power Units = 1pW
+
+
+  Cell Internal Power  =  25.1098 uW   (75%)
+  Net Switching Power  =   8.5315 uW   (25%)
+                         ---------
+Total Dynamic Power    =  33.6414 uW  (100%)
+
+Cell Leakage Power     = 636.1723 uW
+
+
+                 Internal         Switching           Leakage            Total
+Power Group      Power            Power               Power              Power   (   %    )  Attrs
+--------------------------------------------------------------------------------------------------
+io_pad             0.0000            0.0000            0.0000            0.0000  (   0.00%)
+memory             0.0000            0.0000            0.0000            0.0000  (   0.00%)
+black_box          0.0000            0.0000            0.0000            0.0000  (   0.00%)
+clock_network      0.0000            0.0000            0.0000            0.0000  (   0.00%)
+register           5.4999            0.4907        1.3963e+08          145.6156  (  21.74%)
+sequential         0.0000            0.0000            0.0000            0.0000  (   0.00%)
+combinational     19.6099            8.0408        4.9655e+08          524.1981  (  78.26%)
+--------------------------------------------------------------------------------------------------
+Total             25.1098 uW         8.5315 uW     6.3617e+08 pW       669.8137 uW
+1

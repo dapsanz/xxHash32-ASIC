@@ -1,0 +1,104 @@
+Information: Using automatic max wire load selection group 'predcaps'. (ENV-003)
+Information: Using automatic min wire load selection group 'predcaps'. (ENV-003)
+Information: Building multi voltage information for entire design. (MV-022)
+****************************************
+Report : timing
+	-path_type full
+	-delay_type max
+	-max_paths 1
+	-sort_by slack
+Design : interface
+Version: Q-2019.12-SP5
+Date   : Sat May  2 20:41:57 2026
+****************************************
+
+
+  Startpoint: u_controller/curr_state_reg[2]
+               (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: u_datapath/u_acc/data_reg[15]
+               (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  u_controller/curr_state_reg[2]/CLK (DFFARX1)            0.00       0.00 r
+  u_controller/curr_state_reg[2]/Q (DFFARX1)              0.36       0.36 f
+  U120/QN (NAND2X0)                                       0.69       1.05 r
+  U121/ZN (INVX0)                                         0.65       1.70 f
+  U108/QN (NAND2X0)                                       0.44       2.14 r
+  U129/ZN (INVX0)                                         0.51       2.65 f
+  U130/Q (AO222X1)                                        0.60       3.25 f
+  u_datapath/U104/ZN (INVX0)                              1.26       4.51 r
+  u_datapath/U105/Z (NBUFFX2)                             2.63       7.14 r
+  u_datapath/U175/Q (OR2X1)                               2.99      10.13 r
+  u_datapath/U176/ZN (INVX0)                              1.55      11.68 f
+  u_datapath/U177/QN (NOR2X0)                             2.71      14.38 r
+  u_datapath/U178/ZN (INVX0)                              2.22      16.61 f
+  u_datapath/U1570/QN (NOR2X0)                            2.69      19.30 r
+  u_datapath/intadd_0/U23/S (FADDX1)                      1.97      21.27 r
+  u_datapath/U398/ZN (INVX0)                              0.42      21.69 f
+  u_datapath/U477/CO (FADDX1)                             2.13      23.82 f
+  u_datapath/U405/ZN (INVX0)                              0.43      24.25 r
+  u_datapath/intadd_0/U22/CO (FADDX1)                     2.26      26.51 r
+  u_datapath/intadd_0/U21/CO (FADDX1)                     1.60      28.11 r
+  u_datapath/intadd_0/U20/CO (FADDX1)                     1.60      29.71 r
+  u_datapath/intadd_0/U19/CO (FADDX1)                     1.60      31.30 r
+  u_datapath/intadd_0/U18/CO (FADDX1)                     1.60      32.90 r
+  u_datapath/intadd_0/U17/CO (FADDX1)                     1.60      34.49 r
+  u_datapath/intadd_0/U16/CO (FADDX1)                     1.60      36.09 r
+  u_datapath/intadd_0/U15/CO (FADDX1)                     1.60      37.69 r
+  u_datapath/intadd_0/U14/CO (FADDX1)                     1.60      39.28 r
+  u_datapath/intadd_0/U13/CO (FADDX1)                     1.60      40.88 r
+  u_datapath/intadd_0/U12/CO (FADDX1)                     1.60      42.48 r
+  u_datapath/intadd_0/U11/CO (FADDX1)                     1.60      44.07 r
+  u_datapath/intadd_0/U10/CO (FADDX1)                     1.60      45.67 r
+  u_datapath/intadd_0/U9/CO (FADDX1)                      1.60      47.26 r
+  u_datapath/intadd_0/U8/CO (FADDX1)                      1.60      48.86 r
+  u_datapath/intadd_0/U7/CO (FADDX1)                      1.60      50.46 r
+  u_datapath/intadd_0/U6/CO (FADDX1)                      1.60      52.05 r
+  u_datapath/intadd_0/U5/CO (FADDX1)                      1.60      53.65 r
+  u_datapath/intadd_0/U4/CO (FADDX1)                      1.60      55.25 r
+  u_datapath/intadd_0/U3/CO (FADDX1)                      1.60      56.84 r
+  u_datapath/intadd_0/U2/CO (FADDX1)                      1.57      58.42 r
+  u_datapath/U88/ZN (INVX0)                               0.42      58.84 f
+  u_datapath/intadd_1/U7/CO (FADDX1)                      2.15      60.99 f
+  u_datapath/intadd_1/U6/CO (FADDX1)                      1.55      62.54 f
+  u_datapath/intadd_1/U5/CO (FADDX1)                      1.55      64.10 f
+  u_datapath/intadd_1/U4/CO (FADDX1)                      1.55      65.65 f
+  u_datapath/intadd_1/U3/CO (FADDX1)                      1.55      67.21 f
+  u_datapath/intadd_1/U2/CO (FADDX1)                      1.54      68.75 f
+  u_datapath/U1030/Q (XNOR2X1)                            0.76      69.51 r
+  u_datapath/U1031/Q (XNOR3X1)                            0.61      70.11 f
+  u_datapath/U1032/Q (XNOR3X1)                            0.62      70.73 f
+  u_datapath/U1033/Q (XNOR3X1)                            0.62      71.35 f
+  u_datapath/U1151/Q (XNOR3X1)                            0.84      72.19 f
+  u_datapath/U1152/Q (XNOR3X1)                            0.62      72.81 r
+  u_datapath/U1153/Q (XOR3X1)                             0.97      73.78 r
+  u_datapath/U1155/Q (XNOR3X1)                            0.95      74.73 r
+  u_datapath/U1160/Q (XNOR3X1)                            0.96      75.69 f
+  u_datapath/U1197/Q (XOR3X1)                             0.87      76.56 f
+  u_datapath/U1201/ZN (INVX0)                             0.54      77.10 r
+  u_datapath/U1217/Q (MUX21X1)                            0.66      77.76 r
+  u_datapath/U1218/Q (MUX21X1)                            0.80      78.57 f
+  u_datapath/U1220/Q (OA22X1)                             0.46      79.02 f
+  u_datapath/U1222/QN (NAND2X0)                           0.36      79.39 r
+  u_datapath/u_acc/data_reg[15]/D (DFFX1)                 0.30      79.69 r
+  data arrival time                                                 79.69
+
+  clock clk (rise edge)                                 200.00     200.00
+  clock network delay (ideal)                             0.00     200.00
+  clock reconvergence pessimism                           0.00     200.00
+  u_datapath/u_acc/data_reg[15]/CLK (DFFX1)                        200.00 r
+  library setup time                                     -0.13     199.87
+  data required time                                               199.87
+  ------------------------------------------------------------------------------
+  data required time                                               199.87
+  data arrival time                                                -79.69
+  ------------------------------------------------------------------------------
+  slack (MET)                                                      120.19
+
+
+1

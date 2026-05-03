@@ -1,0 +1,45 @@
+ 
+****************************************
+Report : area
+Design : interface
+Version: Q-2019.12-SP5
+Date   : Sat May  2 20:21:31 2026
+****************************************
+
+Information: Updating design information... (UID-85)
+Library(s) Used:
+
+    saed32rvt_tt1p05v25c (File: /home/dperezs/Project/models/saed32rvt_tt1p05v25c.db)
+
+Number of ports:                          175
+Number of nets:                          4592
+Number of cells:                         4004
+Number of combinational cells:           3665
+Number of sequential cells:               331
+Number of macros/black boxes:               0
+Number of buf/inv:                        638
+Number of references:                      40
+
+Combinational area:              10759.948676
+Buf/Inv area:                     1402.620740
+Noncombinational area:            2203.174404
+Macro/Black Box area:                0.000000
+Net Interconnect area:            2984.682286
+
+Total cell area:                 12963.123080
+Total area:                      15947.805366
+
+Hierarchical area distribution
+------------------------------
+
+                                  Global cell area            Local cell area
+                                  -------------------  ----------------------------- 
+Hierarchical cell                 Absolute    Percent  Combi-      Noncombi-  Black-
+                                  Total       Total    national    national   boxes   Design
+--------------------------------  ----------  -------  ----------  ---------  ------  ---------
+interface                         12963.1231    100.0    306.4977    36.5967  0.0000  interface
+u_datapath                        12620.0287     97.4  10453.4510  2166.5777  0.0000  datapath
+--------------------------------  ----------  -------  ----------  ---------  ------  ---------
+Total                                                  10759.9487  2203.1744  0.0000
+
+1

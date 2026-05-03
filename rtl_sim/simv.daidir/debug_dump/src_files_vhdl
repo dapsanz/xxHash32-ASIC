@@ -1,0 +1,8 @@
+/home/dperezs/Project/rtl_sim/../HDL/controller.vhd
+/home/dperezs/Project/rtl_sim/../HDL/counter.vhd
+/home/dperezs/Project/rtl_sim/../HDL/data_buffer.vhd
+/home/dperezs/Project/rtl_sim/../HDL/datapath.vhd
+/home/dperezs/Project/rtl_sim/../HDL/interface.vhd
+/home/dperezs/Project/rtl_sim/../HDL/mult32.vhd
+/home/dperezs/Project/rtl_sim/../HDL/reg.vhd
+/home/dperezs/Project/rtl_sim/../HDL/tb_interface.vhd
